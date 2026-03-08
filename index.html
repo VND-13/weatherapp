@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#4fc3f7">
+</head>
+
+<body>
+
+    <div class="container">
+       <form>
+    <input type="text" placeholder="Search city...">
+    <button type="submit">Search</button>
+    <button type="button" id="installBtn">Download</button>
+</form>
+
+        <div class="card">
+            <div class="card-empty">Enter a city name</div>
+            <div class="spinner"></div>
+            <h2 class="cityName"></h2>
+            <p class="temperature"></p>
+            <p class="error-msg"></p>
+            <img class="img" src="" alt="">
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
